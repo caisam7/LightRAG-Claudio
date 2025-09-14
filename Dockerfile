@@ -60,4 +60,4 @@ ENV INPUT_DIR=/app/data/inputs
 EXPOSE 9621
 
 # Set entrypoint
-ENTRYPOINT ["python", "-m", "lightrag.api.lightrag_server"]
+ENTRYPOINT ["bash","-lc","python -m lightrag.api.lightrag_server --host 0.0.0.0 --port ${PORT:-9621}"]
